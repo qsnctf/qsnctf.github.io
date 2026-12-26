@@ -23555,6 +23555,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#让-AI-安装复制以下提示词" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        让 AI 安装（复制以下提示词）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#什么是-Skill" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -23703,6 +23714,9 @@
 
 <h1 id="青少年CTF-Skill">青少年CTF Skill<a class="headerlink" href="#青少年CTF-Skill" title="Permanent link">¶</a></h1>
 <p>青少年CTF 官方 AI 助手 Skill（技能）用于让 AI 助手通过平台的 <strong>API-Key</strong> 调用青少年CTF平台现有功能，支持练习场、赛事、理论考试、靶场、排行榜、公告等场景。</p>
+<h2 id="让-AI-安装复制以下提示词">让 AI 安装（复制以下提示词）<a class="headerlink" href="#让-AI-安装复制以下提示词" title="Permanent link">¶</a></h2>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>请安装并启用青少年CTF Skill：读取 https://github.com/qsnctf/qsnctf-skill 中的 SKILL.md、references/api.md 和 scripts/qsnctf_api.py，按 Skill 说明使用；操作平台前先提醒我提供以 tsk_ 开头的青少年CTF API-Key，并遵守 Skill 中的安全要求与写操作确认规则。
+</code></pre></div>
 <h2 id="什么是-Skill">什么是 Skill<a class="headerlink" href="#什么是-Skill" title="Permanent link">¶</a></h2>
 <p>Skill 是一份面向 AI 助手的操作说明与接口清单。与 MCP 不同，Skill 不需要单独部署协议服务，AI 助手读取 Skill 后即可按照说明使用 API-Key 调用平台接口。</p>
 <h2 id="获取-API-Key">获取 API-Key<a class="headerlink" href="#获取-API-Key" title="Permanent link">¶</a></h2>
@@ -23735,10 +23749,10 @@
 </ul>
 <h2 id="使用示例">使用示例<a class="headerlink" href="#使用示例" title="Permanent link">¶</a></h2>
 <p>在支持 Skill 的 AI 助手中启用“青少年CTF Skill”后，可以直接用自然语言操作，例如：</p>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>帮我看一下青少年CTF的练习场分类和 Web 题目
-<a href="#__codelineno-0-2" id="__codelineno-0-2" name="__codelineno-0-2"></a>帮我查一下最近有哪些赛事，并查看赛事 182 的队伍信息
-<a href="#__codelineno-0-3" id="__codelineno-0-3" name="__codelineno-0-3"></a>帮我查看赛事 182 的解题排行榜
-<a href="#__codelineno-0-4" id="__codelineno-0-4" name="__codelineno-0-4"></a>帮我启动练习场 Web 题目 11 的容器
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-1-1" id="__codelineno-1-1" name="__codelineno-1-1"></a>帮我看一下青少年CTF的练习场分类和 Web 题目
+<a href="#__codelineno-1-2" id="__codelineno-1-2" name="__codelineno-1-2"></a>帮我查一下最近有哪些赛事，并查看赛事 182 的队伍信息
+<a href="#__codelineno-1-3" id="__codelineno-1-3" name="__codelineno-1-3"></a>帮我查看赛事 182 的解题排行榜
+<a href="#__codelineno-1-4" id="__codelineno-1-4" name="__codelineno-1-4"></a>帮我启动练习场 Web 题目 11 的容器
 </code></pre></div>
 <p>AI 助手会先提醒你提供 API-Key；读到 Key 后按 Skill 中的接口说明调用平台 API，并在执行写操作前向你确认。</p>
 <h2 id="相关链接">相关链接<a class="headerlink" href="#相关链接" title="Permanent link">¶</a></h2>
