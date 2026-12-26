@@ -520,13 +520,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../MCP/" class="md-tabs__link">
+        <a href="../../../Skill/" class="md-tabs__link">
           
   
   
     
   
-  MCP
+  Skill
 
         </a>
       </li>
@@ -23592,14 +23592,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../MCP/" class="md-nav__link ">
+            <a href="../../../Skill/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    MCP
+    Skill
   
 
     
@@ -23616,7 +23616,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    MCP
+    Skill
   
 
           </label>
@@ -24059,9 +24059,9 @@ MVS 在依赖图中选择每个模块被要求的最高最低版本，而不是�
 业务项目优先依赖有明确 tag 的版本；临时伪版本应记录原因并尽快回到正式发布。</p>
 <h2 id="replace-指令">replace 指令<a class="headerlink" href="#replace-指令" title="Permanent link">¶</a></h2>
 <p><code>replace</code> 可把模块版本替换为另一个版本、分叉模块或本地目录。</p>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-7-1" id="__codelineno-7-1" name="__codelineno-7-1"></a><span class="nx">replace</span><span class="w"> </span><span class="nx">example</span><span class="p">.</span><span class="nx">com</span><span class="o">/</span><span class="nx">lib</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">..</span><span class="o">/</span><span class="nx">lib</span>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-7-1" id="__codelineno-7-1" name="__codelineno-7-1"></a><span class="nx">replace</span><span class="w"> </span><span class="nx">example</span><span class="p">.</span><span class="nx">com</span><span class="o">/</span><span class="nx">lib</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="p">..</span><span class="o">/</span><span class="nx">lib</span>
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-8-1" id="__codelineno-8-1" name="__codelineno-8-1"></a><span class="nx">replace</span><span class="w"> </span><span class="nx">example</span><span class="p">.</span><span class="nx">com</span><span class="o">/</span><span class="nx">lib</span><span class="w"> </span><span class="nx">v1</span><span class="mf">.2.0</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">example</span><span class="p">.</span><span class="nx">com</span><span class="o">/</span><span class="nx">fork</span><span class="o">/</span><span class="nx">lib</span><span class="w"> </span><span class="nx">v1</span><span class="mf">.2.1</span><span class="o">-</span><span class="mf">0.20240601000000</span><span class="o">-</span><span class="nx">abcdefabcdef</span>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-8-1" id="__codelineno-8-1" name="__codelineno-8-1"></a><span class="nx">replace</span><span class="w"> </span><span class="nx">example</span><span class="p">.</span><span class="nx">com</span><span class="o">/</span><span class="nx">lib</span><span class="w"> </span><span class="nx">v1</span><span class="mf">.2.0</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="nx">example</span><span class="p">.</span><span class="nx">com</span><span class="o">/</span><span class="nx">fork</span><span class="o">/</span><span class="nx">lib</span><span class="w"> </span><span class="nx">v1</span><span class="mf">.2.1</span><span class="o">-</span><span class="mf">0.20240601000000</span><span class="o">-</span><span class="nx">abcdefabcdef</span>
 </code></pre></div>
 <p>本地 replace 适合短期联调，但依赖开发机目录结构，不能被远程消费者复现。
 主模块中的 replace 不会自动传递给依赖该模块的其他项目。

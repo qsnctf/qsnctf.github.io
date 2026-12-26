@@ -520,13 +520,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../MCP/" class="md-tabs__link">
+        <a href="../../../Skill/" class="md-tabs__link">
           
   
   
     
   
-  MCP
+  Skill
 
         </a>
       </li>
@@ -24871,14 +24871,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../MCP/" class="md-nav__link ">
+            <a href="../../../Skill/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    MCP
+    Skill
   
 
     
@@ -24895,7 +24895,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    MCP
+    Skill
   
 
           </label>
@@ -27223,8 +27223,8 @@ $$</p>
 <p>其中<span class="arithmatex">\(p \in (0, 1)\)</span>。</p>
 <p><strong>验证</strong>：设<span class="arithmatex">\(p = \sigma(z)\)</span>，则：
 $$
-\frac{p}{1-p} = \frac{\sigma(z)}{1-\sigma(z)} = \frac{\frac{1}{1+e<sup -z="-z">{-z}}}{\frac{e</sup> = e^z
-$$}}{1+e^{-z}}} = \frac{1}{e^{-z}</p>
+\frac{p}{1-p} = \frac{\sigma(z)}{1-\sigma(z)} = \frac{\frac{1}{1+e^{-z}}}{\frac{e^{-z}}{1+e^{-z}}} = \frac{1}{e^{-z}} = e^z
+$$</p>
 <div class="arithmatex">\[
 \log\frac{p}{1-p} = \log e^z = z
 \]</div>
@@ -27310,7 +27310,7 @@ P(y = 1 \mid \boldsymbol{x}) \geq 0.5 \Leftrightarrow \sigma(z) \geq 0.5 \Leftri
 = \log \frac{\frac{1}{1+e^{-z}}}{\frac{e^{-z}}{1+e^{-z}}} = \log \frac{1}{e^{-z}} = \log e^z = z = \boldsymbol{w}^{\top}\boldsymbol{x} + b
 \]</div>
 <h4 id="参数的解释">参数的解释<a class="headerlink" href="#参数的解释" title="Permanent link">¶</a></h4>
-<p><strong>定理 3.9</strong>（权重的对数几率解释）：权重<span class="arithmatex">\(w_d\)</span>表示特征<span class="arithmatex">\(x_d\)</span><strong>增加一个单位**时，**对数几率的变化量</strong>。</p>
+<p><strong>定理 3.9</strong>（权重的对数几率解释）：权重<span class="arithmatex">\(w_d\)</span>表示特征<span class="arithmatex">\(x_d\)</span>**增加一个单位**时，<strong>对数几率的变化量</strong>。</p>
 <p><strong>证明</strong>：设<span class="arithmatex">\(\boldsymbol{x}' = \boldsymbol{x} + \boldsymbol{e}_d\)</span>，其中<span class="arithmatex">\(\boldsymbol{e}_d\)</span>是第<span class="arithmatex">\(d\)</span>个坐标为1、其余为0的单位向量。则：</p>
 <div class="arithmatex">\[
 \log \frac{P(y=1 \mid \boldsymbol{x}')}{P(y=0 \mid \boldsymbol{x}')} - \log \frac{P(y=1 \mid \boldsymbol{x})}{P(y=0 \mid \boldsymbol{x})}
@@ -27742,14 +27742,14 @@ $$
 $$</p>
 <p>使用商法则：
 $$
-= \frac{e^{z_i} \cdot \sum_k e^{z_k} - e^{z_i} \cdot e^{z_i}}{(\sum_k e<sup>{z_k})</sup>2} = \frac{e^{z_i}}{\sum_k e^{z_k}} - \frac{e^{2z_i}}{(\sum_k e<sup>{z_k})</sup>2}
+= \frac{e^{z_i} \cdot \sum_k e^{z_k} - e^{z_i} \cdot e^{z_i}}{(\sum_k e^{z_k})^2} = \frac{e^{z_i}}{\sum_k e^{z_k}} - \frac{e^{2z_i}}{(\sum_k e^{z_k})^2}
 $$</p>
 <div class="arithmatex">\[
 = p_i - p_i^2 = p_i(1 - p_i)
 \]</div>
 <p>当<span class="arithmatex">\(i \neq j\)</span>时：
 $$
-\frac{\partial p_i}{\partial z_j} = \frac{\partial}{\partial z_j}\left(\frac{e^{z_i}}{\sum_k e^{z_k}}\right) = \frac{0 - e^{z_i} \cdot e^{z_j}}{(\sum_k e<sup>{z_k})</sup>2} = -p_i p_j
+\frac{\partial p_i}{\partial z_j} = \frac{\partial}{\partial z_j}\left(\frac{e^{z_i}}{\sum_k e^{z_k}}\right) = \frac{0 - e^{z_i} \cdot e^{z_j}}{(\sum_k e^{z_k})^2} = -p_i p_j
 $$</p>
 <h3 id="33-Softmax回归模型">3.3 Softmax回归模型<a class="headerlink" href="#33-Softmax回归模型" title="Permanent link">¶</a></h3>
 <h4 id="模型定义_1">模型定义<a class="headerlink" href="#模型定义_1" title="Permanent link">¶</a></h4>
@@ -28081,8 +28081,8 @@ $$</p>
 <p>回顾前面的定义：</p>
 <p><strong>几何间隔</strong>：样本<span class="arithmatex">\((\boldsymbol{x}^{(n)}, y^{(n)})\)</span>到超平面<span class="arithmatex">\((\boldsymbol{w}, b)\)</span>的几何间隔：
 $$
-\gamma^{(n)} = \frac{y<sup _top="\top">{(n)}(\boldsymbol{w}</sup>
-$$}\boldsymbol{x}^{(n)} + b)}{|\boldsymbol{w}|_2</p>
+\gamma^{(n)} = \frac{y^{(n)}(\boldsymbol{w}<sup _n_="(n)">{\top}\boldsymbol{x}</sup>
+$$} + b)}{|\boldsymbol{w}|_2</p>
 <p><strong>数据集的间隔</strong>：
 $$
 \gamma = \min_{n} \gamma^{(n)}
@@ -28188,8 +28188,8 @@ $$</p>
 <p>支持向量：满足<span class="arithmatex">\(\alpha_n &gt; 0\)</span>的样本称为**支持向量**（Support Vector）。</p>
 <p>由KKT条件，支持向量满足：
 $$
-y<sup _top="\top">{(n)}(\boldsymbol{w}</sup> + b) = 1
-$$}\boldsymbol{x}^{(n)</p>
+y^{(n)}(\boldsymbol{w}<sup _n_="(n)">{\top}\boldsymbol{x}</sup> + b) = 1
+$$</p>
 <p>即支持向量恰好落在**间隔边界**上（距离超平面的距离为<span class="arithmatex">\(1/\|\boldsymbol{w}\|\)</span>）。</p>
 <p><strong>重要性质</strong>：</p>
 <ol>

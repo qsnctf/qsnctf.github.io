@@ -520,13 +520,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../MCP/" class="md-tabs__link">
+        <a href="../../../Skill/" class="md-tabs__link">
           
   
   
     
   
-  MCP
+  Skill
 
         </a>
       </li>
@@ -23603,14 +23603,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../MCP/" class="md-nav__link ">
+            <a href="../../../Skill/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    MCP
+    Skill
   
 
     
@@ -23627,7 +23627,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    MCP
+    Skill
   
 
           </label>
@@ -24035,12 +24035,12 @@
 <p>整数、浮点、字符串可按规则比较；布尔值只能比较相等或不等。
 数组和字段均可比较的结构体可以使用 <code>==</code>；切片、映射和函数不能互相比较，只能在允许时与 <code>nil</code> 比较。</p>
 <p>字符串比较按字节字典序进行，不是自然语言排序：</p>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-3-1" id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"Z"</span><span class="w"> </span><span class="p">&lt;</span><span class="w"> </span><span class="s">"a"</span><span class="p">)</span>
-<a href="#__codelineno-3-2" id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"10"</span><span class="w"> </span><span class="p">&lt;</span><span class="w"> </span><span class="s">"2"</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-3-1" id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"Z"</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="s">"a"</span><span class="p">)</span>
+<a href="#__codelineno-3-2" id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"10"</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="s">"2"</span><span class="p">)</span>
 </code></pre></div>
 <p>面向用户的本地化排序需要专门的 Unicode/locale 处理方案。</p>
 <h2 id="逻辑运算符">逻辑运算符<a class="headerlink" href="#逻辑运算符" title="Permanent link">¶</a></h2>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-4-1" id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="k">if</span><span class="w"> </span><span class="nx">ready</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">count</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">{</span>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-4-1" id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="k">if</span><span class="w"> </span><span class="nx">ready</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">count</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="p">{</span>
 <a href="#__codelineno-4-2" id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="w">    </span><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"run"</span><span class="p">)</span>
 <a href="#__codelineno-4-3" id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="p">}</span>
 <a href="#__codelineno-4-4" id="__codelineno-4-4" name="__codelineno-4-4"></a>
@@ -24059,8 +24059,8 @@
 <a href="#__codelineno-5-5" id="__codelineno-5-5" name="__codelineno-5-5"></a>&lt;&lt;  左移
 <a href="#__codelineno-5-6" id="__codelineno-5-6" name="__codelineno-5-6"></a>&gt;&gt;  右移
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-6-1" id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="nx">flags</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nb">uint8</span><span class="p">(</span><span class="mi">0</span><span class="nx">b1111</span><span class="p">)</span>
-<a href="#__codelineno-6-2" id="__codelineno-6-2" name="__codelineno-6-2"></a><span class="nx">mask</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nb">uint8</span><span class="p">(</span><span class="mi">0</span><span class="nx">b0101</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-6-1" id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="nx">flags</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kt">uint8</span><span class="p">(</span><span class="mb">0b1111</span><span class="p">)</span>
+<a href="#__codelineno-6-2" id="__codelineno-6-2" name="__codelineno-6-2"></a><span class="nx">mask</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kt">uint8</span><span class="p">(</span><span class="mb">0b0101</span><span class="p">)</span>
 <a href="#__codelineno-6-3" id="__codelineno-6-3" name="__codelineno-6-3"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Printf</span><span class="p">(</span><span class="s">"%04b\n"</span><span class="p">,</span><span class="w"> </span><span class="nx">flags</span><span class="o">&amp;^</span><span class="nx">mask</span><span class="p">)</span>
 </code></pre></div>
 <p>位运算适合协议字段、权限位和底层数据处理，不应为了“优化”替代清晰的业务布尔字段。</p>
@@ -24080,21 +24080,21 @@
 <code>*</code> 在一元上下文解引用，在二元上下文执行乘法；具体含义由语法位置决定。</p>
 <h2 id="差异示例一整数除法与浮点除法">差异示例一：整数除法与浮点除法<a class="headerlink" href="#差异示例一整数除法与浮点除法" title="Permanent link">¶</a></h2>
 <div class="highlight"><pre><span></span><code><a href="#__codelineno-9-1" id="__codelineno-9-1" name="__codelineno-9-1"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="mi">7</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">3</span><span class="p">)</span>
-<a href="#__codelineno-9-2" id="__codelineno-9-2" name="__codelineno-9-2"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="nb">float64</span><span class="p">(</span><span class="mi">7</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="nb">float64</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+<a href="#__codelineno-9-2" id="__codelineno-9-2" name="__codelineno-9-2"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="kt">float64</span><span class="p">(</span><span class="mi">7</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="kt">float64</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 </code></pre></div>
 <p>第一项结果为 2，第二项约为 2.3333。
 仅转换最终结果 <code>float64(7 / 3)</code> 已经丢失小数，必须在除法前转换操作数。</p>
 <h2 id="差异示例二逻辑与位运算">差异示例二：逻辑与位运算<a class="headerlink" href="#差异示例二逻辑与位运算" title="Permanent link">¶</a></h2>
 <div class="highlight"><pre><span></span><code><a href="#__codelineno-10-1" id="__codelineno-10-1" name="__codelineno-10-1"></a><span class="nx">logical</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="kc">false</span>
-<a href="#__codelineno-10-2" id="__codelineno-10-2" name="__codelineno-10-2"></a><span class="nx">bitwise</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nb">uint8</span><span class="p">(</span><span class="mi">0</span><span class="nx">b1100</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="nb">uint8</span><span class="p">(</span><span class="mi">0</span><span class="nx">b1010</span><span class="p">)</span>
+<a href="#__codelineno-10-2" id="__codelineno-10-2" name="__codelineno-10-2"></a><span class="nx">bitwise</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kt">uint8</span><span class="p">(</span><span class="mb">0b1100</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="kt">uint8</span><span class="p">(</span><span class="mb">0b1010</span><span class="p">)</span>
 <a href="#__codelineno-10-3" id="__codelineno-10-3" name="__codelineno-10-3"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="nx">logical</span><span class="p">,</span><span class="w"> </span><span class="nx">bitwise</span><span class="p">)</span>
 </code></pre></div>
 <p><code>&amp;&amp;</code> 只接受布尔值并短路；<code>&amp;</code> 接受整数并总会求值两侧。
 Go 不允许像 C 那样用整数 0/1 直接替代布尔条件。</p>
 <h2 id="差异示例三-与-">差异示例三：<code>^</code> 与 <code>&amp;^</code><a class="headerlink" href="#差异示例三-与-" title="Permanent link">¶</a></h2>
-<div class="highlight"><pre><span></span><code><a href="#__codelineno-11-1" id="__codelineno-11-1" name="__codelineno-11-1"></a><span class="nx">a</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nb">uint8</span><span class="p">(</span><span class="mi">0</span><span class="nx">b1100</span><span class="p">)</span>
-<a href="#__codelineno-11-2" id="__codelineno-11-2" name="__codelineno-11-2"></a><span class="nx">b</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nb">uint8</span><span class="p">(</span><span class="mi">0</span><span class="nx">b1010</span><span class="p">)</span>
-<a href="#__codelineno-11-3" id="__codelineno-11-3" name="__codelineno-11-3"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Printf</span><span class="p">(</span><span class="s">"%04b %04b\n"</span><span class="p">,</span><span class="w"> </span><span class="nx">a</span><span class="p">^</span><span class="nx">b</span><span class="p">,</span><span class="w"> </span><span class="nx">a</span><span class="o">&amp;^</span><span class="nx">b</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-11-1" id="__codelineno-11-1" name="__codelineno-11-1"></a><span class="nx">a</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kt">uint8</span><span class="p">(</span><span class="mb">0b1100</span><span class="p">)</span>
+<a href="#__codelineno-11-2" id="__codelineno-11-2" name="__codelineno-11-2"></a><span class="nx">b</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="kt">uint8</span><span class="p">(</span><span class="mb">0b1010</span><span class="p">)</span>
+<a href="#__codelineno-11-3" id="__codelineno-11-3" name="__codelineno-11-3"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Printf</span><span class="p">(</span><span class="s">"%04b %04b\n"</span><span class="p">,</span><span class="w"> </span><span class="nx">a</span><span class="o">^</span><span class="nx">b</span><span class="p">,</span><span class="w"> </span><span class="nx">a</span><span class="o">&amp;^</span><span class="nx">b</span><span class="p">)</span>
 </code></pre></div>
 <p><code>a ^ b</code> 将不同位设为 1；<code>a &amp;^ b</code> 清除 <code>a</code> 中对应 <code>b</code> 为 1 的位。
 权限撤销等场景中，位清除通常比异或更符合幂等语义。</p>

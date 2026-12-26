@@ -520,13 +520,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../MCP/" class="md-tabs__link">
+        <a href="../../../Skill/" class="md-tabs__link">
           
   
   
     
   
-  MCP
+  Skill
 
         </a>
       </li>
@@ -23766,14 +23766,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../../MCP/" class="md-nav__link ">
+            <a href="../../../Skill/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    MCP
+    Skill
   
 
     
@@ -23790,7 +23790,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    MCP
+    Skill
   
 
           </label>
@@ -24513,7 +24513,7 @@ y_t = f\left(y_{t-1}, y_{t-2}, \ldots, y_{t-p}, \; \mathbf{x}_t, \mathbf{x}_{t-1
 \]</div>
 <p><strong>隐藏状态更新</strong>：
 $$
-\mathbf{h}<em t-1="t-1">t = \mathbf{z}_t \odot \mathbf{h}</em>_t
+\mathbf{h}_t = \mathbf{z}<em t-1="t-1">t \odot \mathbf{h}</em>_t
 $$} + (1 - \mathbf{z}_t) \odot \tilde{\mathbf{h}</p>
 <p>GRU的更新门 <span class="arithmatex">\(\mathbf{z}_t\)</span> 同时扮演了LSTM中遗忘门和输入门的角色，且两者之间形成互补约束（<span class="arithmatex">\(\mathbf{z}_t\)</span> 和 <span class="arithmatex">\(1 - \mathbf{z}_t\)</span>），确保了新旧信息之间的直接权衡。</p>
 <p><strong>LSTM vs GRU</strong>：GRU的参数量约为LSTM的75%（2个门 vs 3个门，无独立记忆单元），在训练速度和计算效率上具有优势。Chung等人（2014）的实验表明，GRU在多数任务上的表现与LSTM相当，在某些小规模数据集上甚至更优（得益于更少的参数带来的正则化效果）。然而，对于需要精细控制信息读写的复杂任务（如长文本生成、程序合成），LSTM的额外容量可能提供优势。选择LSTM还是GRU更多是一个经验性问题，通常需要根据具体任务通过实验确定。</p>
