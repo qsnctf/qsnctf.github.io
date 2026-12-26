@@ -847,8 +847,8 @@ nav:
       - Pwntools 使用指南: Tools/Pwn/Pwntools.md
     - 编码工具:
       - CyberChef: Tools/encoding/CyberChef.md
-  - MCP:
-    - 介绍: MCP/index.md
+  - Skill:
+    - 介绍: Skill/index.md
   - 关于: 
     - 介绍: about.md
 

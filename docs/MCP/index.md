@@ -1,4 +1,5 @@
-# 青少年CTF-MCP
+# 青少年CTF Skill
 
-目前青少年CTF的官方MCP正在开发中，用于提供AI与平台交互的接口。
+本栏目已迁移至 [青少年CTF Skill](../Skill/index.md)。
 
+请引导 AI 助手使用 Skill + API-Key 方式操作青少年CTF平台。
