@@ -2,6 +2,12 @@
 
 青少年CTF 官方 AI 助手 Skill（技能）用于让 AI 助手通过平台的 **API-Key** 调用青少年CTF平台现有功能，支持练习场、赛事、理论考试、靶场、排行榜、公告等场景。
 
+## 让 AI 安装（复制以下提示词）
+
+```text
+请安装并启用青少年CTF Skill：读取 https://github.com/qsnctf/qsnctf-skill 中的 SKILL.md、references/api.md 和 scripts/qsnctf_api.py，按 Skill 说明使用；操作平台前先提醒我提供以 tsk_ 开头的青少年CTF API-Key，并遵守 Skill 中的安全要求与写操作确认规则。
+```
+
 ## 什么是 Skill
 
 Skill 是一份面向 AI 助手的操作说明与接口清单。与 MCP 不同，Skill 不需要单独部署协议服务，AI 助手读取 Skill 后即可按照说明使用 API-Key 调用平台接口。
