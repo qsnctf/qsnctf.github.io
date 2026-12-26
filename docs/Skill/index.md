@@ -49,6 +49,8 @@ AI 助手会先提醒你提供 API-Key；读到 Key 后按 Skill 中的接口说
 
 ## 相关链接
 
+- GitHub 仓库：https://github.com/qsnctf/qsnctf-skill
+
 - 平台地址：https://www.qsnctf.com/
 - API-Key 管理：登录平台后进入“个人中心 → 我的API-Key”
 - Skill 接口清单：见 Skill 的 `references/api.md`
