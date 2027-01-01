@@ -60,6 +60,10 @@ plugins:
   - tags # 标签
   - markmap # 思维导图
 
+# 让搜索索引只在打开搜索时加载（见 hooks/search_lazy.py）
+hooks:
+  - hooks/search_lazy.py
+
 
 docs_dir: docs
 site_dir: site
