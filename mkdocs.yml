@@ -708,6 +708,18 @@ nav:
       - Dockerfile 进阶与构建艺术: DevOps/Docker/dockerfile-advanced-builds.md
       - 数据持久化与网络矩阵: DevOps/Docker/storage-and-networking.md
       - 多容器编排与集群生态: DevOps/Docker/compose-and-cluster.md
+    - 网络知识:
+      - 运维网络知识地图: DevOps/Network/index.md
+      - 网络基础: DevOps/Network/basics.md
+      - IP 地址与子网划分: DevOps/Network/ip-subnet.md
+      - 交换机、路由与 VLAN: DevOps/Network/switching-routing.md
+      - TCP 与 UDP: DevOps/Network/tcp-udp.md
+      - DNS 与 DHCP: DevOps/Network/dns-dhcp.md
+      - 网络服务协议: DevOps/Network/services.md
+      - HTTP、HTTPS 与 Web 通信: DevOps/Network/web.md
+      - NAT、防火墙与 VPN: DevOps/Network/nat-vpn.md
+      - 网络排障与抓包: DevOps/Network/troubleshooting.md
+      - 网络安全与网络架构: DevOps/Network/security-architecture.md
   - Misc: 
     - 介绍: Misc/index.md
     - 编码:
@@ -749,6 +761,18 @@ nav:
         - MP3: Misc/Steganography/MP3_Steganography.md
     - 爆破:
       - 爆破: Misc/Brute_Force/Brute_Force.md
+    - 电子取证:
+      - 电子取证导论: Misc/Forensics/index.md
+      - 取证基础与规范: Misc/Forensics/fundamentals.md
+      - 磁盘与文件系统取证: Misc/Forensics/disk-filesystem.md
+      - Windows 取证: Misc/Forensics/windows.md
+      - Linux 取证: Misc/Forensics/linux.md
+      - 内存取证: Misc/Forensics/memory.md
+      - 网络流量取证: Misc/Forensics/network.md
+      - 移动设备取证: Misc/Forensics/mobile.md
+      - 文件元数据与时间线: Misc/Forensics/artifacts.md
+      - 取证工具与命令速查: Misc/Forensics/tools.md
+      - 取证报告模板: Misc/Forensics/report.md
   - Crypto: 
     - 介绍: Crypto/index.md
     - 古典密码:
@@ -851,4 +875,3 @@ nav:
     - 介绍: Skill/index.md
   - 关于: 
     - 介绍: about.md
-
